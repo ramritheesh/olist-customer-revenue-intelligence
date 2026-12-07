@@ -1,295 +1,105 @@
-# 🛒 Olist Customer & Revenue Intelligence
+# Olist Customer & Revenue Intelligence
 
-An end-to-end e-commerce analytics project built using **PostgreSQL, SQL, Power BI, and DAX** to analyze customer behavior, revenue performance, product categories, regional trends, and delivery operations.
+A **SQL (PostgreSQL) and Power BI / DAX** e-commerce business intelligence project analyzing the public Brazilian Olist dataset across revenue trends, customer retention cohorts, product categories, delivery performance, and customer review ratings.
 
-The project transforms raw transactional data into business-focused insights covering **revenue growth, customer retention, product performance, customer satisfaction, and logistics efficiency**.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-SQL%20Analytics-4169E1?logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard%20%26%20DAX-F2C811?logo=powerbi&logoColor=black)
+![Tests](https://img.shields.io/badge/Automated%20Tests-None-9CA3AF)
 
----
-
-## 📌 Project Overview
-
-E-commerce businesses generate large volumes of data across customers, orders, products, sellers, payments, reviews, and logistics.
-
-This project analyzes the **Olist Brazilian E-Commerce Public Dataset** to understand:
-
-- Revenue and sales performance
-- Customer purchasing behavior
-- Customer retention and repeat purchases
-- Product category performance
-- Seller performance
-- Delivery efficiency
-- Customer satisfaction
-- Regional business performance
-
-The goal is to turn transactional data into **actionable insights that can support business and operational decisions**.
+> **Scope Note:** This is a **pure SQL and Business Intelligence (Power BI)** analytics project. It does **not** train or evaluate machine learning models.
 
 ---
 
-# 📊 Dashboard Preview
+## Problem Statement
 
-## 1. Executive Sales & Customer Overview
+E-commerce teams need unified visibility across order payments, customer cohorts, product categories, and fulfillment logistics to understand why repeat purchases remain low and how delivery delays affect customer review ratings. This repository organizes PostgreSQL analytical queries alongside Power BI report screenshots covering executive revenue, delivery operations, category performance, and regional customer patterns.
 
+---
+
+## Dashboard Preview (Power BI Exported Pages)
+
+### 1. Executive Sales & Customer Overview
 ![Executive Sales & Customer Overview](Screenshots/olist_report_page-0001.jpg)
 
-Provides an overview of:
-
-- Revenue
-- Orders
-- Customers
-- Average Order Value
-- Customer reviews
-- Monthly revenue trends
-- Product category performance
-- Payment methods
-- Delivery performance
-
----
-
-## 2. Delivery & Operations Intelligence
-
+### 2. Delivery & Operations Intelligence
 ![Delivery & Operations Intelligence](Screenshots/olist_report_page-0002.jpg)
 
-Analyzes:
-
-- Delivery time
-- Delivery delays
-- On-time delivery
-- Regional delivery performance
-- Seller-state performance
-- Impact of delivery delays on customer satisfaction
-
----
-
-## 3. Product Category Performance
-
+### 3. Product Category Performance
 ![Product Category Performance](Screenshots/olist_report_page-0003.jpg)
 
-Analyzes:
-
-- Revenue by category
-- Customer satisfaction
-- Category performance
-- Revenue vs review score
-- Growth opportunities
-- Low-performing categories
-
----
-
-## 4. Customer & Regional Intelligence
-
+### 4. Customer & Regional Intelligence
 ![Customer & Regional Intelligence](Screenshots/olist_report_page-0004.jpg)
 
-Analyzes:
-
-- Customer distribution
-- Revenue by state
-- Revenue per customer
-- Repeat customers
-- Regional customer satisfaction
-
 ---
 
-# 🎯 Business Questions
-
-The analysis focuses on answering the following business questions:
-
-### Revenue & Sales
-
-- How has revenue changed over time?
-- Which product categories generate the most revenue?
-- Which regions contribute the most revenue?
-- What is the average order value?
-
-### Customer Analytics
-
-- How many customers make repeat purchases?
-- What percentage of customers return?
-- How does customer behavior vary across regions?
-- Where are the biggest customer retention opportunities?
-
-### Product Analytics
-
-- Which categories generate high revenue?
-- Which categories have weaker customer satisfaction?
-- Which categories combine strong revenue with high ratings?
-- Which categories represent potential growth opportunities?
-
-### Operations & Logistics
-
-- How frequently are orders delivered late?
-- Which regions experience higher delivery delays?
-- How do delayed deliveries affect customer reviews?
-- Which operational areas require improvement?
-
----
-
-# 📈 Key Business Metrics
-
-| Metric | Value |
-|---|---:|
-| Total Revenue | 32.02M |
-| Total Orders | 99K |
-| Total Customers | 96K |
-| Average Order Value | 321.98 |
-| Average Review Score | 4.09 |
-| Average Delivery Time | 12.50 days |
-| Delivery Delay Rate | 7.87% |
-| On-Time Delivery Rate | 89% |
-| Repeat Customers | 3K |
-| Repeat Customer Rate | 3.12% |
-| Orders per Customer | 1.03 |
-| Average Freight Cost / Order | 22.82 |
-
----
-
-# 🔎 Key Insights
-
-## 💰 Revenue Performance
-
-- Revenue showed strong growth throughout 2017 and early 2018.
-- November 2017 recorded the highest monthly revenue, coinciding with the seasonal Black Friday period.
-- Health & Beauty, Watches & Gifts, and Bed Bath & Table were among the strongest revenue-generating categories.
-- Revenue is concentrated across a relatively small number of high-performing regions.
-
----
-
-## 👥 Customer Retention
-
-One of the most important findings was the low repeat-purchase rate.
-
-Only **3.12% of customers made repeat purchases**, indicating a significant opportunity to improve customer retention.
-
-Potential actions include:
-
-- Loyalty programs
-- Personalized promotions
-- Post-purchase engagement
-- Targeted retention campaigns
-- Personalized product recommendations
-
----
-
-## 🚚 Delivery & Customer Experience
-
-Delivery performance has a measurable relationship with customer satisfaction.
-
-Key observations:
-
-- Most orders were delivered on time.
-- Delayed orders received lower customer ratings.
-- Some regions consistently experienced higher delivery delays.
-- Delivery performance improved over the analyzed period.
-
-This indicates that improving logistics and fulfillment can contribute to a better customer experience.
-
----
-
-## 🛍️ Product Category Performance
-
-Several categories demonstrated strong revenue performance.
-
-Health & Beauty and Sports & Leisure combined relatively strong revenue with high customer satisfaction.
-
-Other categories such as:
-
-- Bed Bath & Table
-- Watches & Gifts
-- Computers Accessories
-- Furniture Decor
-
-generated substantial revenue while showing opportunities to improve customer satisfaction.
-
----
-
-## 🌎 Regional Performance
-
-São Paulo was the strongest market in terms of both customer volume and revenue.
-
-The analysis also shows that:
-
-- Revenue is concentrated among a small number of states.
-- Customer satisfaction is relatively stable across regions.
-- Regional delivery performance varies significantly.
-
----
-
-# 💡 Business Recommendations
-
-## 1. Improve Customer Retention
-
-The low repeat-purchase rate represents one of the largest growth opportunities.
-
-**Recommended actions:**
-
-- Introduce loyalty programs
-- Create personalized campaigns
-- Develop post-purchase engagement
-- Target high-value customers with retention offers
-
----
-
-## 2. Reduce Delivery Delays
-
-Delivery delays negatively affect customer satisfaction.
-
-**Recommended actions:**
-
-- Identify regional delivery bottlenecks
-- Improve fulfillment planning
-- Monitor seller-level delivery performance
-- Optimize logistics partnerships
-
----
-
-## 3. Invest in High-Performing Categories
-
-High-revenue categories can be used as growth drivers.
-
-**Recommended actions:**
-
-- Increase marketing investment
-- Improve inventory planning
-- Develop category-specific promotions
-- Expand high-performing product ranges
-
----
-
-## 4. Improve Low-Rated Categories
-
-Categories generating strong revenue but weaker ratings represent an opportunity to improve customer experience.
-
-**Recommended actions:**
-
-- Investigate product quality issues
-- Improve product information
-- Analyze seller performance
-- Identify recurring customer complaints
-
----
-
-# 🧮 Customer Retention Analysis
-
-A dedicated retention analysis was added to evaluate customer purchasing behavior beyond overall sales performance.
-
-The analysis focuses on:
-
-- First purchase date
-- Repeat purchase behavior
-- Customer order frequency
-- Customer revenue
-- Monthly customer cohorts
-- Cohort retention
-- Repeat customer rate
-
-### Customer Lifecycle
+## Repository Structure & SQL Inventory
 
 ```text
-First Purchase
-      ↓
-Customer Activation
-      ↓
-Second Purchase
-      ↓
-Repeat Customer
-      ↓
-Long-Term Retention
+olist-customer-revenue-intelligence/
+├── SQL/
+│   ├── 01_data_preparation.sql        # Timestamp casting on olist_orders_dataset & zip null check
+│   ├── 02_business_kpis.sql           # Revenue, customers, AOV, avg review, orders/customer, repeat rate
+│   ├── 03_revenue_analysis.sql        # Monthly trend, top month, state revenue, category revenue
+│   ├── 04_customer_intelligence.sql   # (Header: Delivery & Logistics) Avg delivery days, delay & state delays
+│   ├── 05_operations_analysis.sql     # (Header: Customer Experience) Category & state review scores, delay impact
+│   └── 06_retention_analysis.sql      # Cohort retention CTE querying consolidated 'orders' relation
+├── Screenshots/
+│   ├── olist_report_page-0001.jpg
+│   ├── olist_report_page-0002.jpg
+│   ├── olist_report_page-0003.jpg
+│   └── olist_report_page-0004.jpg
+└── README.md
+```
+
+### SQL File Notes (Verified Against Source)
+- **`01_data_preparation.sql`–`05_operations_analysis.sql`:** Query standard Kaggle Olist PostgreSQL table names (`olist_orders_dataset`, `olist_customers_dataset`, `olist_order_payments_dataset`, `olist_order_reviews_dataset`, `olist_order_items_dataset`, `olist_products_dataset`, `product_category_name_translation`).
+- **Filename vs. Content Mismatch:** `SQL/04_customer_intelligence.sql` contains the **Delivery & Logistics Analysis** queries (`avg_delivery_days`, `Delayed` vs `On Time`, regional delay > 50 orders), while `SQL/05_operations_analysis.sql` contains the **Customer Experience Analysis** queries (category review scores, delayed vs on-time review ratings, customers/reviews by state).
+- **`SQL/06_retention_analysis.sql` Relation Prerequisite:** Queries `FROM orders` expecting `customer_unique_id`, `order_purchase_timestamp`, and `payment_value`, which must be created separately as a joined table or view because `01_data_preparation.sql` does not define `orders`.
+
+---
+
+## Author-Reported Power BI Summary Figures
+
+The figures below are transcribed from the exported Power BI report screenshots in `Screenshots/`. Because neither the raw CSV files, PostgreSQL load scripts, SQL query outputs, nor the `.pbix` workbook are stored in this repository, **these metrics cannot be independently reproduced or audited from repository files alone**:
+
+| Metric (Dashboard Export) | Reported Value |
+|---|---|
+| Total Revenue | `32.02M` |
+| Total Orders | `99K` |
+| Total Customers | `96K` |
+| Average Order Value | `321.98` |
+| Average Review Score | `4.09` |
+| Average Delivery Time | `12.50 days` |
+| Delivery Delay Rate | `7.87%` |
+| On-Time Delivery Rate | `89%` |
+| Repeat Customers | `3K` (`3.12%`) |
+| Orders per Customer | `1.03` |
+| Average Freight Cost / Order | `22.82` |
+
+*(Note: `32.02M` revenue and `321.98` AOV differ from single-table `SUM(payment_value)` totals typically associated with the public Olist dataset, and `89%` On-Time + `7.87%` Delay do not sum to `100%`. Because raw CSVs, SQL execution outputs, and the `.pbix` workbook are not committed, these discrepancies cannot be independently resolved from the committed artifacts.)*
+
+---
+
+## Database Setup Requirements
+
+This repository does **not** include schema DDL (`CREATE TABLE`) statements, CSV import commands, or `.pbix` source files. To run `SQL/01`–`SQL/05` locally in PostgreSQL:
+1. Download the [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) from Kaggle.
+2. Create PostgreSQL tables matching the Kaggle CSV filenames (`olist_orders_dataset`, `olist_customers_dataset`, `olist_order_payments_dataset`, `olist_order_reviews_dataset`, `olist_order_items_dataset`, `olist_products_dataset`, `product_category_name_translation`) and import the CSVs.
+3. Execute `SQL/01_data_preparation.sql` through `SQL/05_operations_analysis.sql` in sequence.
+4. Before running `SQL/06_retention_analysis.sql`, create an `orders` view/table joining `olist_orders_dataset`, `olist_customers_dataset`, and `olist_order_payments_dataset` (`customer_unique_id`, `order_id`, `order_purchase_timestamp::timestamp`, `payment_value`).
+
+---
+
+## Testing, CI & Limitations
+
+- **Automated Tests & CI:** **None** (`0` automated tests; `.github/workflows/` absent).
+- **Missing Reproducibility Artifacts:** Raw CSVs, PostgreSQL `CREATE TABLE` / `COPY` scripts, SQL execution logs, and the Power BI `.pbix` file are not included in Git.
+- **SQL Naming & Undefined View:** `SQL/04` and `SQL/05` filenames are swapped relative to their SQL comment headers, and `SQL/06_retention_analysis.sql` fails unless a custom `orders` table/view is created first.
+- **License:** No `LICENSE` file is currently present in the repository.
+
+---
+
+## Author
+
+**Ram Ritheesh**
+- GitHub: [github.com/ramritheesh](https://github.com/ramritheesh)
